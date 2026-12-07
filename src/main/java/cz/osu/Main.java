@@ -15,7 +15,7 @@ public class Main {
     public static void main(String[] args) throws IOException {
         ClockAngles angles = ClockAngles.forTime(CLOCK_HOUR, CLOCK_MINUTE, CLOCK_SECOND);
         BufferedImage clockImage = new ClockRenderer(Path.of("imgs_hodiny")).render(angles);
-        Path outputPath = Path.of("hodiny_081835.png");
+        Path outputPath = Path.of("clock_081835.png");
         if (!ImageIO.write(clockImage, "png", outputPath.toFile())) {
             throw new IOException("No PNG writer is available");
         }
